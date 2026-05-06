@@ -1,0 +1,4 @@
+.obsidian/
+.autodoc/alerts.json
+knowledge-dump/processed/
+knowledge-dump/inbox/*.md

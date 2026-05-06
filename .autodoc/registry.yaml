@@ -1,0 +1,14 @@
+# LTM Project Registry
+
+# Add your projects here to enable automatic documentation updates.
+# The nightly agent checks each repo for commits in the last 24 hours
+# and updates the corresponding LTM documentation file.
+
+# projects:
+#   - name: "My Project"
+#     path: "Projects/My Project.md"
+#     repo: "/path/to/my-project-repo"
+#
+#   - name: "Another Project"
+#     path: "Projects/Another Project.md"
+#     repo: "/path/to/another-repo"
